@@ -1,0 +1,29 @@
+CAPTURE NOTE - Lane I
+Sources: SBA FOIA-data aggregators and PPP databases, searched Dec 16, 2026.
+Exact material:
+
+1) Wallis Bank as SBA lender (sbafoia.com, built on SBA FOIA loan data):
+"Wallis State Bank (now Wallis Bank) of Wallis, TX (FDIC Cert: 20845)...
+1,433 SBA loans totaling $1.75B since FY2010."
+Hotel lending table (same source): "Wallis Bank - 206 loans - $504,168,400"
+(hotel/motel SBA loans). hotels.versico.com: "Wallis Bank - 1,385 SBA loans -
+$1,741,824,400"; 2025 alone: 107 loans, $194,700,300. Wallis Bank is one of
+the most active SBA 7(a) hotel lenders in the country. Whether Tower
+Capital's Wallis loan is itself an SBA 7(a) loan is NOT stated in any
+document reached.
+
+2) Tower Capital PPP loan (statnorth.com PPP database, from SBA data):
+"Tower Capital Group LP - Loan Amount $847K - Lender Midland States Bank -
+Approval Date 04/10/2020 - Forgiveness $855K, Forgiven 03/31/2021 - Jobs
+Retained 135 - NAICS 721110 (Hotels)." ppp.directory (SBA data): loan in the
+"$350,000-1 million" range, Midland States Bank, approved April 10, 2020,
+135 jobs. Forgiven in full; not a live claim.
+
+3) EIDL timing context (SBA's own COVID-19 EIDL page): "As of May 6, 2022,
+SBA is no longer processing COVID-19 EIDL loan increase requests or requests
+for reconsideration of previously declined loan applications that were
+received on or before May 6, 2022 if funding was not available." The SBA's
+recorded $774K mortgage on 700 E Adams St is dated 05/09/2022 (Elementix
+capture). An SBA mortgage taken directly by the SBA as mortgagee is the
+pattern of a direct SBA loan (EIDL loans over $200,000 took real estate
+collateral); the program is NOT named in any document reached.

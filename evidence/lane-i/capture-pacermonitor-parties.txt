@@ -1,0 +1,21 @@
+CAPTURE NOTE - Lane I
+Source: PACERMonitor public case page, Tower Capital Group, LP (5:26-bk-50689),
+Texas Western Bankruptcy Court. Opened and read Dec 16, 2026 (page crawled
+Dec 10, 2026; docket shown current to Nov 30, 2026). Exact party entries:
+
+Creditor - DSI Holdings Corporation - counsel Michael G. Colvard, Martin &
+Drought, P.C., 112 East Pecan Street Suite 1616, San Antonio, TX 78205.
+Creditor - Knight Restoration, LLC, 5151 San Felipe Street Suite 800,
+Houston, TX 77056 - counsel Michael P. Ridulfo, Kane Russell Coleman Logan.
+Creditor - United States Of America (SBA) - counsel Steven B. Bass, U.S.
+Attorney's Office (docket entry #50, Nov 13, 2026, per bkalerts mirror, names
+Jeffrey Arnold as the appearing attorney for the SBA).
+Creditor - Wallis Bank - counsel Robert L. Barrows, Langley & Banack, Inc.,
+745 E. Mulberry, Suite 700, San Antonio, TX 78212.
+Interested Party - Hilco Real Estate, LLC, 5 Revere Drive, Suite 320,
+Northbrook, IL 60062.
+U.S. Trustee - United States Trustee - SA12; Jessica Lanoue Hanzlik.
+Debtor - Tower Capital Group, LP, 128 Westcourt Lane, San Antonio, TX 78257.
+Case data: Type Corporation; # of Creditors 1-49; Est. Assets $1,000,001 to
+$10 million; Est. Liabilities $1,000,001 to $10 million; Nature of Business
+"Single Asset Real Estate"; Nature of Debts "Primarily Business".

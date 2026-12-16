@@ -1,0 +1,19 @@
+EVIDENCE CAPTURE, Lane H, Wyndham/CATA deep dive
+Fetched December 16, 2026 (America/Chicago) via page text fetch.
+SOURCE: HB 4496, Enrolled, 104th General Assembly, official ilga.gov text
+URL: https://ftp.ilga.gov/Legislation/104/HB/10400HB4496enr.htm
+
+"Base year" (Sec. 5-10):
+"'Base year' means the calendar year that is immediately before the calendar year in which the Office of the Governor approves the Capital Area Tourism Project within the Capital Area Tourism District."
+
+"State sales tax increment" (Sec. 5-10):
+"'State sales tax increment' means that portion of the State sales tax from all transactions located within a Capital Area Tourism District that is in excess of the aggregate State sales tax from all transactions located within a Capital Area Tourism District for the same month in the base year, as determined by the Department of Revenue."
+
+"State tax contribution" (Sec. 5-10):
+"'State tax contribution' means 100% of the State sales tax increment generated within the Capital Area Tourism District and received by the State."
+
+STAR counting language (Sec. 5-10, definition of "Capital Area Tourism Project"):
+"For the purpose of determining the number of STAR bond projects approved in an Economic Development Region, as limited by Section 5-15 of the Statewide Innovation Development and Economy Act, a Capital Area Tourism Project shall be considered a STAR bond project."
+
+Sec. 5-80, "Concurrent development":
+"Nothing in this Act shall in any way limit, restrict, or prevent the concurrent establishment, creation, or development of a STAR bond district or STAR bond project within any part of Sangamon County or the City of Springfield, excluding the territory within the Capital Area Tourism District that otherwise satisfies the requirements of the Statewide Innovation Development and Economy Act; provided, that in no event shall the pledged capital area tourism revenues be used for any purposes other than those authorized by this Act."

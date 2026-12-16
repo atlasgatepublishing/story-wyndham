@@ -1,0 +1,14 @@
+EVIDENCE CAPTURE, Lane A, Wyndham/CATA deep dive
+Source: Sangamon County Clerk (Don Gray), official county website document download
+URL: http://sangamonil.gov/DesktopModules/EasyDNNNews/DocumentDownload.ashx?portalid=0&moduleid=8841&articleid=934&documentid=3074
+Fetched: December 16, 2026 via page text fetch. Full text of the agenda:
+
+"AGENDA
+SANGAMON COUNTY BOARD
+SPECIAL MEETING
+200 S. 9th Street, Room 222 December 16, 2026
+I. Call to Order II. Invocation III. Pledge of Allegiance IV. Roll Call
+1. Resolution to approve the County submitting an offer in the Tower Capital Group, LP bankruptcy proceeding to purchase the real estate formerly known as the Wyndham Hotel, 700 East Adams Street, Springfield, Illinois.
+V. Old Business VI. New Business A. Resolutions B. Appointments VII. Public Comment VIII. Recess"
+
+This is the ONLY item of business on the special meeting agenda. The agenda authorizes consideration of "the real estate" only.

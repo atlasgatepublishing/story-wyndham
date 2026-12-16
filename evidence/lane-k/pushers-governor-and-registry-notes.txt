@@ -1,0 +1,22 @@
+CAPTURE: Who pushed, in their own published words, and the Governor question. Fetched December 16, 2026.
+
+1. SEN. DORIS TURNER, Senate Democrats press release, published December 7, 2026 (illinoissenatedemocrats.com), fetched in full:
+"Today we delivered on a project that I have been relentlessly pursuing for years because I believe it will save downtown Springfield," said Turner.
+"We're so close to the finish line, and I want to thank all the partners involved in making this happen."
+"From economic development to affordable housing, this package lays the foundation to bring in the resources Springfield needs. This is what the community has asked for and it's time to deliver."
+
+2. SEN. TURNER, June 1, 2026 release (senatordoristurner.com, "Turner sends Downtown Springfield Economic Development Plan to House"):
+"State Senator Doris Turner advanced a package through the Senate to revitalize downtown Springfield... House Bill 4496 passed the Senate Sunday and heads to the House for concurrence."
+The same release describes Senate Bill 2829 as a parallel package vehicle that "passed the Senate Executive Committee Wednesday" (May 27, 2026).
+
+3. SEN. TURNER on why the House did not concur in the spring (as reported by Lee Enterprises wire, wire.lee.net, August 2026):
+"The issue was not the votes," Turner said. "We had the votes. The issue was the timing and the whole bears thing took up all the oxygen in the room. I feel really good about it getting it done in veto."
+
+4. THE GOVERNOR - NEGATIVE, stated plainly: No statement from the Governor's Office itself about HB 4496 was found in any source reached on December 16, 2026: no gov.illinois.gov press release, and no coverage quoting his office on the bill. Every outlet reached (NPR Illinois, Illinois Times, State Journal-Register, WCIA) characterizes his position the same way, as expectation, not statement: "Gov. JB Pritzker is expected to sign the legislation" (NPR Illinois, December 3, 2026); "sending the measure to Gov. JB Pritzker's desk for his expected signature" (Illinois Times, December 2026). The only assertion of his intention inside a primary document is the recital in Sangamon County Resolution 1 (December 16, 2026 special meeting): "Governor Pritzker has stated that he will sign House Bill No. 4496" (county document, held in evidence/capture-1). That is the county stating his position, not the Governor stating it.
+Pointer only (not verified against a primary document): a Sangamon Reporter account of December 3, 2026 reports Mayor Buscher "recognized Hoffman and the Governor's Office for their assistance and thanked Turner for the numerous meetings."
+
+5. ORGANIZED OPPOSITION TO SIGNING: Illinois Hotel & Lodging Association, statement carried by SJ-R and NPR Illinois after December 3 passage, Keenan Irish, VP of government relations and member engagement:
+"Hotel operators support sustainable efforts to bring more visitors to Springfield, but taxing private hotels to finance a project that includes a property tax exempt and government-owned competitor is simply the wrong approach... We encourage Gov. JB Pritzker to veto this legislation and urge lawmakers and local leaders to work with Springfield's hotel industry to craft a more balanced plan."
+The Springfield Hotel & Lodging Association (President Darin Dame) did NOT join the veto call; its December 14, 2026 statement asked that a local hotel representative be appointed to the CATA board (NPR Illinois, December 14, 2026).
+
+6. LOBBYIST REGISTRY - WALL, with the exact route: The Secretary of State's Lobbyist Information Search (apps.ilsos.gov/lobbyistsearch, linked from ilsos.gov/departments/index/lobbyist.html) is a form-driven lookup by lobbyist last name and registration year; it cannot be driven by text fetch, and no registration for SMEAA, Sangamon County, the City of Springfield, Garfield, the Growth Alliance, or either hotel association tied to HB 4496 was located through web search. Registrations also do not name individual bills in the public search fields reached. Route for a live browser: apps.ilsos.gov/lobbyistsearch, search 2026 registrations by the lobbyists' surnames once known, or search the Lobbyist Registration and Expenditure Reporting System's entity listings for each named organization; expenditure reports are filed semi-monthly and would show activity, not bill numbers.

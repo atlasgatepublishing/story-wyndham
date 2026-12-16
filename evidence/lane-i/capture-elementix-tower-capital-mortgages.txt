@@ -1,0 +1,24 @@
+CAPTURE NOTE - Lane I
+Source: Elementix investor profile, "Al Rajabi — Investor Profile" (elementix.ai),
+a compilation from Sangamon County recorded documents. Opened and read in full
+Dec 16, 2026. Aggregator, not the Recorder's own record; figures are the recorded
+documents as compiled. Exact text:
+
+"Tower Capital Group LP is a corporation incorporated on 07/15/2019 in IL. The
+company's mailing address is 700 E Adams St, Springfield, IL 62701-1218. This
+entity currently shows a Withdrawn status."
+
+"Tower Capital Group LP currently has 3 recorded mortgages with a combined
+value of approximately $5.8M across all filings."
+
+Mortgage table (creditor / face / recorded / property / status):
+- Wallis Bank - $5.0M face - recorded 11/07/2022 - 700 E Monroe St - Open
+- U.S. Small Business Administration - $774K face - recorded 05/09/2022 -
+  700 E Adams St - Open
+- (third filing not shown on the free page)
+
+Mortgage relationships listed: Wallis Bank (Mortgage), Midland States Bank
+(Mortgage), U.S. Small Business Administration (Mortgage).
+
+Properties: 3 total, incl. 701 E Monroe St and 700 E Monroe St, Springfield;
+"acquired for $7.4M" (the 2019 purchase).

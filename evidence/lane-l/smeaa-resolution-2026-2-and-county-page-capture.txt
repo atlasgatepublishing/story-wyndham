@@ -1,0 +1,17 @@
+EVIDENCE CAPTURE, Lane L, Wyndham/CATA deep dive
+Fetched December 16, 2026 (America/Chicago) via page text fetch.
+
+SOURCE 1: CivicIQ record of SMEAA meeting, August 31, 2026
+URL: https://civiciq.com/public-project/at-its-august-31-2026-meeting-smeaa-adopted-resolution-no-40b9bdc2-1dee-5004-b1c2-ae3d8173e951
+"At its August 31, 2026 meeting, SMEAA adopted Resolution No. 2026-2 supporting Sangamon County's proposal to expand the BOS Center. The resolution said the county had nearly finished a four-month pre-development period with Garfield Public/Private, including preliminary design and engineering, cost estimates, financial modeling, a bond underwriter selection, a parking study, and a second feasibility study."
+"The expansion would add a proposed 30,000- to 40,000-square-foot master ballroom and would be financed by a countywide Hotel Operators' Occupation Tax of up to 3%. The board encouraged the county board to approve the matter at its September 1 meeting."
+Companion CivicIQ item (search result, same meeting): "The motion passed by roll call vote, 10 Aye and 1 Not Present."
+The BOS Center's own board page (theboscenter.com/smeaa-board) lists official minutes for "August 31, 2026."
+
+SOURCE 2: Sangamon County project page, "Sangamon County Moves Forward with BOS Center Expansion" (sangamonil.gov, published Sept. 2, 2026, updated Dec. 7, 2026), fetched in full Dec. 16, 2026.
+Key text: "Current plans call for a new master ballroom and approximately 30,000 to 40,000 square feet of additional meeting and event space. Construction is anticipated to begin in fall 2027."
+"The BOS Center expansion is being designed so that the headquarters hotel can be added in the future if the necessary state approval and funding are secured."
+Documents linked at the foot of the page include: "26.08.26_Springfield-IL_Reduced-Package_Final" (the DLR Group concept package, Source 3).
+
+SOURCE 3: "26.08.26_Springfield-IL_Reduced-Package_Final," DLR Group, "SPRINGFIELD HOTEL CENTER & CONFERENCE / CONCEPT PACKAGE 08.27.2026," "BOS HOTEL & CONVENTION CENTER EXPANSION," Scheme A, fetched via the county page's document link (documentid=2953) Dec. 16, 2026.
+Content as extracted: site massing and floor plans for a combined hotel and convention center expansion fronting E. Adams Street between S. 8th and S. 9th Streets, adjoining the existing BOS Center; hotel arrival on E. Adams; Level 2 "GRAND BALLROOM 28,952 SF"; seat counts (Grand Ballroom 1,570). The extracted text carries NO cost figures, no budget, and no approval language. It is a concept design package only.

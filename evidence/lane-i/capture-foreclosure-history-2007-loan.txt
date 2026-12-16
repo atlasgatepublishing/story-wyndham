@@ -1,0 +1,33 @@
+CAPTURE NOTE - Lane I
+Sources: Illinois Times reporting of the Sangamon County foreclosure case,
+searched and read Dec 16, 2026. REPORTING of court documents, not the
+documents themselves; graded SUPPORTS in the lane file.
+
+Illinois Times, June 16, 2016 ("Hotel foreclosure"):
+- "The foreclosure stems from a $17.3 million 10-year mortgage taken out in
+  2007 by Pinnacle Partnership, a group of local investors that includes the
+  late Dennis Polk and Robert Egizii, majority owner."
+- "More than $15 million remains owing on the loan, which features a $15
+  million balloon payment due next spring."
+- "the bank that holds the mortgage started foreclosure proceedings in
+  April, seeking a total award of nearly $16 million that includes default
+  penalties of more than $2,100 per day, totaling more than $574,000."
+- "the bank that holds the mortgage concedes that Pinnacle Partnership...
+  has kept payments current." The stated trigger: the hotel switched from
+  Hilton to Wyndham in January 2015 without required lender permission,
+  after Hilton demanded up to $20 million in upgrades.
+
+Illinois Times, Nov 8, 2018: "U.S. Bank took ownership in September, after
+Egizii turned over keys to the property management firm in a settlement";
+Crescent Hotels and Resorts appointed to manage. The loan sat in the
+LB-UBS Commercial Mortgage Trust 2007-C2: SEC free-writing prospectus
+filed April 25, 2007 for "LB-UBS Commercial Mortgage Trust 2007-C2,
+Commercial Mortgage Pass-Through Certificates, Series 2007-C2" (SEC File
+No. 333-129844); a Fitch Ratings release of March 26, 2013 documents that
+trust's sale of a delinquent-loan portfolio; the trust's Form 10-D names
+LaSalle Bank National Association as trustee, Wachovia Bank as master
+servicer, and LNR Partners as special servicer.
+
+Tower Capital's own purchase: $7.4M at the 2019 foreclosure sale, seller
+LB-UBS 2007-C2 East Adams Street LLC (PTAX-203, doc 2019R16490) - held,
+Lane E.

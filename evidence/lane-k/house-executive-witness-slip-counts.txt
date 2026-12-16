@@ -1,0 +1,16 @@
+CAPTURE: House Executive Committee witness slip results, HB 4496 Senate Floor Amendment No. 2 (concurrence), official ILGA hearing results pages, fetched December 16, 2026.
+Hearing: House Executive Committee, December 1, 2026, 2:00 PM, Room 118 Capitol Building, Springfield, IL. Chairperson Ann M. Williams; Vice-Chair Robert "Bob" Rita; Republican Spokesperson Ryan Spain.
+
+SFA2 page: https://ilga.gov/House/hearings/Results?CommitteeId=3057&HearingId=23242&CClerkVoteId=47500&LegislationDocumentId=211446&LegislationId=165270&View=Bill
+Page heading: "Witness Slip Information For HB4496 - SFA002"
+Counts shown on the official page: Proponent (6); Opponent (27); No Position (0).
+Vote Details: Result - Recommends Be Adopted. Committee vote 11-0, Spain not voting (Yea: Buckner, Coffey, Davidsmeyer, Gordon-Booth, Hammond, Hernandez, Mah, Rita, Smith, West, Williams).
+
+SFA3 page: https://ilga.gov/House/hearings/Results?CommitteeId=3057&HearingId=23242&CClerkVoteId=47501&LegislationDocumentId=211453&LegislationId=165270&View=Bill
+Page heading: "Witness Slip Information For HB4496 - SFA003"
+Counts shown on the official page: Proponent (4); Opponent (23); No Position (0).
+Vote Details: Result - Recommends Be Adopted, same 11-0 vote.
+
+LIMIT, stated plainly: on both pages the individual slip tables (columns Name / Firm, Business Or Agency / Representing / Testimony) render empty under text fetch; the names are populated by the interactive GA Dashboard script and do not come through. The counts above are from the official pages themselves. To get the names, open either Results page in a live browser and read the Proponent and Opponent tables, or open the bill's "Witness Slips" tab at https://my.ilga.gov/Legislation/BillStatus?DocTypeID=HB&DocNum=4496&GAID=18&SessionID=114&LegID=165270 in a live browser.
+
+CONTRAST, original labs bill: House State Government Administration Committee, February 25, 2026, HB 4496 as introduced drew Proponent (3), Opponent (0): Allison Nickrent (Illinois Department of Public Health, oral), Captain John Thompson #5560 (Illinois State Police), Jeff Tucka (Illinois EPA). Source: official ILGA hearing results page for that hearing, fetched December 16, 2026.

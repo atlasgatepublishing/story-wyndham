@@ -1,0 +1,8 @@
+EVIDENCE CAPTURE, Lane D, Wyndham/CATA deep dive
+Source: State Journal-Register (sj-r.com), "Bill expanding BoS Center, medical district in Springfield stalls," Claire Grant (Steven Spearie contributing), June 2, 2026
+URL: https://www.sj-r.com/story/news/state/2026/06/02/bill-expanding-bos-center-medical-district-stalls-in-springfield/90301931007/
+Fetched: December 16, 2026 (America/Chicago) via page text fetch. Key text:
+"The authority would be a political subdivision of local government, with three members appointed by the Sangamon County Board, one member appointed by the Springfield City Council and one member appointed by the Springfield Metropolitan Exposition and Auditorium Authority (SMEAA)."
+"SMEAA operates the BoS Center. State Rep. Mike Coffey, R-Springfield, is the chair of SMEAA's board."
+"The proposed board has led to push back from some city leaders, while Mayor Misty Buscher pledged support for the legislation."
+Sen. Doris Turner filed the amendment adding the Capital Area Tourism Authority Act on May 26, 2026; HB 4496 "already on third reading for state labs was gutted just before 6 p.m. on the final night of session by Sen. Turner."

@@ -1,0 +1,20 @@
+EVIDENCE CAPTURE, Lane L, Wyndham/CATA deep dive
+Fetched December 16, 2026 (America/Chicago) via page text fetch and search.
+
+SOURCE 1: Springfield Business Journal, "Banking on the BOS Center," published Sept. 2, 2026, fetched in full.
+"Hotel taxes will rise 3% one month from now to pay for a $60 million expansion of Springfield's publicly owned convention center after a 20-5 vote by the Sangamon County Board on Sept. 1."
+"The County Board is expected to vote in summer 2027 to finalize the low-interest borrowing through a bond issue that would pay for the project over a period of up to 30 years. Construction then would begin in fall 2027, with completion two years after that."
+"Local officials have decided to pursue expansion of the BOS Center alone and not wait until the Illinois General Assembly acts on proposed legislation that would pair the project with construction of an upscale, $140 million hotel with 200 to 300 rooms."
+McFadden, on delay: "Delaying decisions on the project for three to nine months ... would add $700,000 a month in inflation-related construction costs and would cause the project to be scaled back as a result."
+On the studies' release: "The county has released parts of the studies to the public. But Van Meter said the county won't make public the parts that include calculations of the net economic and fiscal impact of the new hotel tax and the BOS Center expansion... 'We're just not releasing the mathematics behind that judgment from the professionals.'"
+
+SOURCE 2: State Journal-Register, Aug. 26, 2026 (search result text):
+"Officials identified the total cost for the expansion at $60 million." (This is the earliest appearance of the $60 million figure reached; no document reached shows a derivation.)
+
+SOURCE 3: Illinois Times, "$60 million BOS Center expansion backed," Aug. 2026 (search result text):
+"Bonds - a form of low-interest borrowing issued by the county - would fund the convention center expansion and be paid off over a 30-year period with $2.4 million a year in proceeds from the new countywide hotel tax, Van Meter said. Funds to repay the bonds also would come from $500,000 a year in lease revenue the county would receive from the SMEAA board for the expanded convention space, he said."
+"Construction on the expansion of the BOS Center into space now used as a county-owned parking lot immediately south of the building is expected to begin in fall 2027 and last for two years."
+Also (Nov. 2026 Illinois Times, via search): "The County Board voted in October to approve a $135,000 contract with the consulting firm Conventions, Sports & Leisure International to come up with suggestions on ways to improve the BOS Center's use of space as the facility is renovated and expanded." (Lane D records SMEAA paying half.)
+
+SOURCE 4: DataBid project summary (search result text):
+"Sangamon County owns the proposed development site; the Springfield Metropolitan Exposition and Auditorium Authority owns and operates the BOS Center." "The proposed hotel would be built immediately south of the BOS Center on a parking lot separated from the [center] by East Adams Street" [as extracted].

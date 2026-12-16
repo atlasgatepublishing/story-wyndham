@@ -1,0 +1,13 @@
+EVIDENCE CAPTURE, Lane H, Wyndham/CATA deep dive
+Fetched December 16, 2026 (America/Chicago).
+
+SOURCE 1: Sangamon County Board meeting of September 1, 2026, minutes as republished with the meeting transcript by Illinois Record / OpenIllinois (illinoisrecord.org; sangamoncounty.myopenillinois.org). The county's own September 1, 2026 minutes PDF is NOT in the held mirror set; this is a minutes-tracking republication and is graded SUPPORTS in the lane findings.
+"Resolution enacting a countywide hotel operators' occupation tax of three percent, dedicated to the Bank of Springfield Center expansion, was adopted by roll-call vote of 20 yeas to 5 nays. Voting no: Ms. Clarke, Ms. Deppe, Mr. Hall, Ms. Scaife, and Ms. Sheppard. An amendment by Mr. Madonia, on bond counsel's recommendation, permitting adjustment of the rate until bonds are issued was adopted unanimously; a sunset amendment proposed by Mr. Cahnman was rejected after bond counsel and underwriters advised it would be fatal to the bond sale."
+The meeting's roll-call transcript rendering independently shows Clarke, Deppe, Hall, and Sheppard voting no on the item.
+The 20-5 tally itself is confirmed by the county's own project page (held, Lane C): "On September 1, the Sangamon County Board voted 20-5 to approve the 3% hotel and motel tax."
+
+SOURCE 2: Sangamon County Board minutes, October 13, 2026 (official county document, sangamondepartments.blob.core.windows.net, Clerk/County Board minutes), resolution list:
+"33. Resolution allowing operators to retain 2% of the Hotel Tax to offset collection expense."
+The October 13, 2026 agenda (same official source) carries the same item 33.
+
+SOURCE 3: Sangamon County Board minutes, December 8, 2026 (held, Lane C evidence, dec-minutes.txt): Resolution 39 was amended "following discussions with hotel operators"; the amendments align County exemptions with state law, require seven days' notice before the Auditor examines hotel records, and "reaffirm that county hotel-motel tax revenue may be used only for the BOS Center expansion." Res 39 was adopted with Sheppard the only recorded no vote (minutes-based summaries give 27-1 and 28-1 in different renderings; the held minutes record one member in opposition).

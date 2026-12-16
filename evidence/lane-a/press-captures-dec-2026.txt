@@ -1,0 +1,45 @@
+EVIDENCE CAPTURES, Lane A, Wyndham/CATA deep dive (press statements attributed to named officials; used for statements, not as primary proof)
+Fetched December 16, 2026 via web search result text and page fetches.
+
+1. STATE JOURNAL-REGISTER, "Sangamon County set to purchase Wyndham for $4.5M" (Dec. 14-15, 2026), https://www.sj-r.com/story/news/local/2026/12/14/sangamon-county-set-to-purchase-wyndham-at-city-centre-for-4-5-million/93234788007/
+- "Sangamon County is set to purchase the abandoned Wyndham at City Centre for $4.5 million by preferred bid."
+- "If approved, the purchase would be funded through the county's general fund from the old owner, Tower Capital Group's bankruptcy court settlement, before transferring over to the Capital Area Tourism Authority board, which will repay the county, according to Sangamon County Board Chairman Andy Van Meter."
+- "Hilco Real Estate, LLC took over the real estate auction and sale conduction subject to approval by Order of the U.S. Bankruptcy Court for the Western District of Texas."
+- "The bidding for the hotel at 700 E. Adams St. closed on Sept. 30, senior director at Hilco Global Jamie Coté confirmed to the SJ-R on Sept. 15, alleging bids had been received for the hotel. Bids that did not exist, Van Meter told the SJ-R on Dec. 14."
+- Van Meter, quoted: "That bidding process was extended because they didn't get any bids at that time even though they said they did, they really didn't get any bids at that time."
+- "County leaders monitored as new bids were placed after Oct. 1, and with the passage of the tourism board in the Illinois statehouse, applied for purchase of the hotel Dec. 13."
+- "Tower Capital, which bought the Wyndham in a foreclosure sale ... filed for Chapter 11 bankruptcy on March 18, 2026, after a insurance fraud lawsuit over the hotel's closure."
+- "According to the county, options on the future of the hotel are still being discussed between a $10 million tear down and redevelopment of the hotel and two connected restaurant spaces, or an $80 million renovation of the 1970's hotel."
+
+2. LEE ENTERPRISES / SJ-R, "Former Wyndham City Centre is for sale, following settled allegations" (filed Dec. 2026), wire.lee.net
+- "The property is valued at $8 million, including personal property listed, according to bankruptcy documents filed in the court."
+- "The Starbucks franchise is included in the sale, subject to the building reopening & Starbucks' approval."
+- "A rooftop communications lease generates monthly revenue of $12,000, available separately from the real estate."
+- Bankruptcy filing detail: the hotel "was a fully operational hotel until that time, when an unidentified person or people vandalized the hotel, causing extensive property damage to the hotel's six passenger elevators..." and extensive water damage across most of the 30 floors.
+
+3. SPRINGFIELD BUSINESS JOURNAL, "County plans to buy Wyndham Hotel" (Dec. 14, 2026)
+- "Van Meter made the announcement at 1 p.m. Dec. 14, the same day a status hearing was scheduled involving the hotel's owners – Al Rajabi and Tower Capital – in U.S. Bankruptcy Court for the Western District of Texas."
+- "The Sangamon County Board plans to meet at 5:30 p.m. Dec. 16 to vote on whether to finalize a bid ... Van Meter said he believes there is at least one other bidder."
+- "Under the proposal ... The Wyndham property then would become exempt from property taxes."
+- "Tearing down the Wyndham would cost at least $11 million, Van Meter said, and court records indicate the structure is valued at $7 million."
+- "As recently as Nov. 23, Van Meter told Illinois Times that the county had 'no plans to bid for the Wyndham at this time.'"
+
+4. ILLINOIS TIMES, "If you bid it, they will come" (Dec. 2026)
+- Van Meter, Dec. 14 press conference: "Mayor (Misty) Buscher, Sen. (Doris) Turner, Rep. (Mike) Coffey and I have, for some time, retained bankruptcy counsel to monitor the developments in the bankruptcy court regarding the Wyndham property. Over the weekend, this team agreed that the county would offer $4.5 million for the Wyndham property."
+- "Hilco Global, the company conducting the auction of the property, informed us that our bid would be reported as the preferred bidder to the bankruptcy court at a hearing today in Dallas and accepted following final action by the County Board on Wednesday."
+- Van Meter: "All of us would have preferred a lower price, but the price is a result of a formal bidding process conducted by Hilco Global, which requires us to successfully compete against other bidders."
+- Van Meter: "I'm confident the board will vote to approve the purchase" (Dec. 16 special meeting).
+- City Corporation Counsel John Moredock told the City Council the hotel "is in bankruptcy (court) in Texas. There was an auction for the sale; they have not confirmed that sale or had any additional bankruptcy filings regarding whether or not they've consummated the sale," and listed liens on the property.
+
+5. SANGAMON REPORTER, "County Plans Purchase of Former Wyndham" (Dec. 14, 2026)
+- "Van Meter said local leaders have worked with bankruptcy counsel for several months to monitor proceedings involving Columbia Properties, the owner of the former hotel." (NOTE: the debtor of record is Tower Capital Group, LP; no held document explains the name "Columbia Properties.")
+- "The purchase would initially be funded through the county's general fund. Sangamon County would temporarily retain ownership before transferring the property to the Capital Area Tourism Authority (CATA) once the authority is established. The county would be fully reimbursed through bond proceeds, with a bond issuance anticipated in the fall of 2027."
+- "Van Meter said the authority is expected to become operational within the next several months and would receive funding through a state contribution of sales tax revenue and revenue generated by visitors to the community."
+- "The acquisition would secure an additional half city block in downtown Springfield."
+
+6. SPRINGFIELD BUSINESS JOURNAL, "Wyndham owner settles lawsuits with insurance company" (May 27, 2026)
+- "Tower Capital filed for Chapter 11 bankruptcy in the Western District of Texas in March. Tower Capital stated in the filing it had liabilities of $7.68 million and total assets of $8.08 million, of which the Wyndham Springfield property accounted for the vast majority."
+- "The city of Springfield is listed as a creditor in the bankruptcy, although the amount of the city's claim is listed as 'unknown.'"
+- E.L. Pruitt Co. claim filed with the Sangamon County Recorder Jan. 6: $386,855 for temporary chiller and HVAC services at the Wyndham in October 2024 (the May SJ-R version puts Pruitt's bankruptcy claim at around $93,000 and the Sangamon County Water Reclamation District's at around $23,000).
+- "Rajabi, who bought the Wyndham Springfield in a foreclosure sale in 2019, is general manager of San Antonio, Texas-based Tower Capital."
+- Tower Capital reported business revenue of $6.16 million in 2024, then $1.65 million in 2025 after the hotel's closure, and no business revenue for the first part of 2026.

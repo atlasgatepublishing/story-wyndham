@@ -1,0 +1,17 @@
+EVIDENCE CAPTURE, Lane H, Wyndham/CATA deep dive
+Fetched December 16, 2026 (America/Chicago) via web search of official State pages.
+
+SOURCE 1: 50 ILCS 475/5-15 (Statewide Innovation Development and Economy Act), official ILCS text via ilga.gov (Source: P.A. 104-453, eff. 12-12-25):
+"Sec. 5-15. Limitations on STAR bond districts and STAR bond projects. The Office of the Governor, in consultation with the Department, the Department of Revenue, and the Governor's Office of Management and Budget, shall have final approval of all STAR bond districts and STAR bond projects established under this Act, which may be established throughout the 10 Economic Development Regions in the State as established by the Department. Regardless of the number of STAR bond districts established within any Economic Development Region: (i) only one STAR bond project may be approved for each Economic Development Region having a population of less than 600,000; (ii) up to 3 STAR bond projects may be approved for each Economic Development Region having a population of between 600,000 and 999,999; and (iii) up to 4 STAR bond projects may be approved for each Economic Development Region having a population of 1,000,000 or more, excluding projects located in STAR bond districts established under the Innovation Development and Economy Act."
+"A STAR bond project that is not located in a NOVA district may not receive reimbursement from the proceeds of bonds secured by State sales tax increment that exceeds the lesser of (1) 50% of the total development costs or (2) an aggregate amount of $75,000,000."
+
+SOURCE 2: DCEO, "STAR Bonds" page (dceo.illinois.gov/star-bonds.html), FAQ updated October 7, 2026:
+"STAR Bond Projects are limited based on population
+- 1 project: population of less than 600,000
+- 3 projects: population of between 600,000 and 999,999 (North Central and Southwest)
+- 4 projects: population of 1 million or more (Northeast)"
+"There are limitations on the number of projects that may be located in each of the State's 10 economic development regions... Regions with a population of less than 600,000: 1 project per region."
+DCEO's January 2026 STAR framework deck states the same tiers as "> 1 million - 4 projects (NE); > 600,000 - 3 projects (NC & SW); < 600,000 - 1 project (all others)."
+Sangamon County sits in DCEO's Central Economic Development Region, which is not North Central, Southwest, or Northeast; it is therefore in the one-project tier.
+
+SOURCE 3: Governor's press release, February 9, 2026 (gov.illinois.gov/news/press-release.32179.html), "Growth of STAR bond program promotes development and revitalization in Illinois communities": confirms the same population tiers and the June 1, 2026 notice-of-intent deadline for districts.

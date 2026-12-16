@@ -1,0 +1,16 @@
+CAPTURE: Floor debate. The official verbatim transcripts were NOT retrieved (wall stated below). What follows is the debate as reported by named outlets, graded SUPPORTS/BACKGROUND in the lane report, never as transcript.
+
+SENATE, May 31, 2026 (Illinois Times, "Downtown Springfield bill fails to come to fruition," June 2026):
+- The Senate approved amended HB 4496 "around 10:30 p.m. May 31," 38 to 19; the House never called concurrence that night.
+- Turner, before the vote: "This is good public policy that will benefit the capital city for generations to come. Expanding the Bank of Springfield Center and bringing a headquarter hotel to downtown will create jobs, boost the local economy and breathe new life into this once-buzzing central hub."
+- Turner argued the bill "rolled together three separate bills she had previously introduced."
+- Turner, answering Sen. Steve McClure (R-Springfield), said an expanded BOS Center would have multiple event spaces: "The problem is with booking and not being able to have more than one event happening at the same time, which really creates some problems when you are looking at bringing in large conventions."
+- Sen. Jason Plummer (R-Vandalia) argued against funding a new hotel through hotel taxes (the report's sentence is truncated in the fetched copy; the argument's direction is stated, its full wording is not held).
+- The bill "received no Republican votes" in the Senate; named opponents included Republican Sens. Steve McClure of Springfield, Jill Tracy of Quincy, and Sally Turner of Lincoln (Illinois Times, December 2026).
+
+HOUSE, December 3, 2026 (Illinois Times, "Bill to fund BOS Center expansion passes"):
+- Sponsor Rep. Jay Hoffman (D-Swansea), before the vote: "With a diminished amount of foot traffic in downtown, developers more often look to other areas, and they develop there." "Many of us in this room have spent our adult lives, especially the spring of our adult lives, here in Springfield." Lawmakers have "an obligation to make sure that our capital city is in good shape when visitors come here to visit Lincoln sites and to visit our state Capitol. I think this will go a long way to do just that."
+- Bipartisan yes votes named: Democrats Sue Scherer and Jehan Gordon-Booth; Republicans Mike Coffey, Wayne Rosenthal, C.D. Davidsmeyer, Norine Hammond, and Minority Leader Tony McCombie.
+- Mayor Misty Buscher testified in favor in the House Executive Committee on December 1, 2026 (Illinois Times and SJ-R both report this; the committee's own slip tables are the primary record and are walled, see the slip capture).
+
+WALL, stated plainly: The official Senate transcript for May 31, 2026 and House transcript for December 3, 2026 are published through the search-driven transcript indexes at my.ilga.gov (Senate Transcripts / House Transcripts); a text fetch cannot drive those indexes and no direct transcript PDF for either day was located. A third-party full-text index of the same official transcripts exists at openilga.org, also search-driven. Route for a live browser: my.ilga.gov, Senate Transcripts, legislative day of May 31, 2026, search "4496"; House Transcripts, December 3, 2026, search "4496."

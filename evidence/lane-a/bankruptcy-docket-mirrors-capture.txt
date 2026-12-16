@@ -1,0 +1,10 @@
+EVIDENCE CAPTURE, Lane A, Wyndham/CATA deep dive
+Sources: U.S. Bankruptcy Court, Western District of Texas, official court calendar page (www2.txwb.uscourts.gov/calendar/alt/12-14-2026-5.htm); bkalerts.com docket mirror for case 5:26-bk-50689; PACERMonitor case page. Fetched via web search results, December 16, 2026.
+
+COURT CALENDAR (the court's own page): "26-50689-alt Tower Capital Group, LP, Chapter: 11"; debtor represented by Dean William Greer; a status hearing in the case was set for 12/14/2026 at 10:00 AM, SA Courtroom 3 / Zoom (Judge Thomas presiding). The docket text mirrored at bkalerts: "Status Hearing Set For 12/14/2026 at 10:00 AM at SA Courtroom 3 ... ***RESET IN OPEN COURT ON 11/30/26***."
+
+BKALERTS DOCKET MIRROR (entries visible): #1 Voluntary Petition (filed 03/18/2026); #41 First Amended Disclosure Statement; #45 Order Regarding the First Amended Disclosure Statement (11/06/2026); #49 Certificate of Service (11/09/2026); #50 Notice of Appearance for Creditor United States of America (SBA) (11/13/2026); #51 Chapter 11 Monthly Operating Report for the month ending 10/31/2026 (11/18/2026). No motion to approve a sale, no sale order, and no bid-procedures order appears in the mirrored entries through November 30, 2026.
+
+PACERMONITOR: debtor address 128 Westcourt Lane, San Antonio, TX 78257 (one mirror renders "28 Westcourt Ln"); estimated assets $1,000,001 to $10 million; estimated liabilities $1,000,001 to $10 million; 1-49 creditors.
+
+COURTLISTENER WALL NOTE: CourtListener search for the case returned HTTP 403 to the text fetch tool on December 16, 2026. Route for Terry: sign in at courtlistener.com, search case number 5:26-bk-50689, In re Tower Capital Group, LP, U.S. Bankruptcy Court for the Western District of Texas (San Antonio Division), or pull the same docket on PACER (case 26-50689-alt). The petition, schedules (which carry the $8 million property valuation reported by the SJ-R), any bid procedures order, and any sale motion/order are the documents to take from that docket.
